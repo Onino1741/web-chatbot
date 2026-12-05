@@ -1,4 +1,4 @@
-﻿# 長者健康助手（HealthBot）網頁前端
+# 長者健康助手（HealthBot）網頁前端
 
 **線上網站：** https://ai-chatbot-bd1a8.web.app
 
@@ -81,3 +81,9 @@ npx firebase deploy --only hosting
 - `node_modules/`、`dist/`、`.firebase/` 不納入版本庫，請自行 `npm install`。
 - 更換 Botpress bot 或 Webchat 設定後，請同步更新 `src/App.jsx` 的 `CLIENT_ID`，重新建置並部署。
 - 聊天內容與帳號資料由 Botpress 雲端處理；本前端只負責介面與連線。
+
+---
+
+## 版權
+
+Copyright © 2026 Hu Tsz Chung（胡子聰）. All rights reserved.
