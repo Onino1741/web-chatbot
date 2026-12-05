@@ -86,4 +86,4 @@ npx firebase deploy --only hosting
 
 ## 版權
 
-Copyright © 2026 Hu Tsz Chung（胡子聰）. All rights reserved.
+Copyright © 2026 Hu Tsz Chung. All rights reserved.
