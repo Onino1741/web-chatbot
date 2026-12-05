@@ -1,9 +1,5 @@
 ﻿# 長者健康助手（HealthBot）網頁前端
 
-PolyU SPEED Group 2 專案網頁。提供長者友善的登入介面與大字聊天室，並透過 Botpress Webchat 連接到已發佈的 HealthBot。
-
-**成員：** CTY（Chan Tsz Yan）、HTC（Hu Tsz Chung）、KKH（KU Ka Ho）、SHK（Sung Hok Kan）
-
 **線上網站：** https://ai-chatbot-bd1a8.web.app
 
 ---
