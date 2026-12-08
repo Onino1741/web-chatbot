@@ -6,7 +6,7 @@ const TIMEOUT_MS = 20000; // 第一次逾時：自動換新對話重試一次
 const CRED_KEY = "hb-cred";
 const NUDGE_TEXT = "請再提供另一則不同的健康資訊。";
 const ANSWER_NUDGE = "請依我上一則問題分段回答。";
-const INTRO_TEXT = "歡迎！這個聊天機器人是由以下學生開發的：PolyU SPEED: CTY, HTC, KKH, SHK";
+const INTRO_TEXT = "歡迎！這個聊天機器人由 Hu Tsz Chung（胡子聰）開發。";
 const WEBCHAT_KEY = "healthbot-webchat-3";
 const ACTIVE_KEY = "hb3-active-session";
 const LAST_USER_KEY = "hb3-last-user";
@@ -904,14 +904,14 @@ export default function App() {
   }
 
   const shown = useMemo(() => {
-    // 從「歡迎回來／初次見面」開始，不顯示登入過程；最前面固定加上學生開發歡迎句
+    // 從「歡迎回來／初次見面」開始，不顯示登入過程；最前面固定加上開發者歡迎句
     const greetIdx = messages.findIndex(
       (m) => !isOut(m) && /^(歡迎回來|初次見面)/.test(textOf(m).trim())
     );
     const fromId = chatFromId ? messages.findIndex((m) => m.id === chatFromId) : -1;
     const start = fromId >= 0 ? fromId : greetIdx;
     const rest = start < 0 ? messages : messages.slice(start);
-    const already = rest.some((m) => /學生開發|PolyU SPEED/.test(textOf(m)));
+    const already = rest.some((m) => /胡子聰|Hu Tsz Chung/.test(textOf(m)));
     if (already) return rest;
     const intro = {
       id: "hb-intro",
